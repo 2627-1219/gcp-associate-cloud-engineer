@@ -1,4 +1,4 @@
-gcloud auth list                          # ver cuentas autenticadas
-gcloud config get-value project           # ver proyecto activo
-gcloud projects list                      # listar todos los proyectos
-gcloud services list --enabled            # ver APIs habilitadasgit
+gcloud auth list                          
+gcloud config get-value project    
+gcloud projects list                      
+gcloud services list --enabled     
